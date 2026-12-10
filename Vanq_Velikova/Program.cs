@@ -50,6 +50,7 @@
             Console.WriteLine($"{p3:f2}");
             Console.WriteLine($"{p4:f2}");
             Console.WriteLine($"{p5:f2}");
+            Console.WriteLine("Git umrfghjhgfgi");
         }
     }
 }
